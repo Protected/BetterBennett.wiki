@@ -29,4 +29,6 @@ The following symbols may appear both in the avatar's expression menu and throug
   - **[[Visuals]]**
   - **[[GoGo Loco]]**
 
+- **[[Facial Expressions system]]** - Drives the avatar's facial expression.
+
 - **[[Credits]]** - Credits and sources for assets included in the avatar.
