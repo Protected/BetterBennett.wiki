@@ -19,7 +19,6 @@ The following symbols may appear both in the avatar's expression menu and throug
 - **[[Performance]]** - Some information about the avatar's performance.
 
 - **[[Expressions menu]]** - A list of avatar features organized according to the expressions menu.
-  - **[[Actions]]**
   - **[[Clothes]]**
   - **[[Body]]**
   - **[[Presets]]**
