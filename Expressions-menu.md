@@ -8,9 +8,9 @@ The avatar's expressions menu has the following sections:
 
 **[[Presets]]** - Contains premade themes and macros that can be used to quickly modify settings from the **Clothes**, **Body** and **Visuals** menus simultaneously.
 
-**[[Props]]** - Toggle and control the props included with the avatar.
+<img width="24px" height="24px" alt="PC Only" title="PC Only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> **[[Props]]** - Toggle and control the props included with the avatar.
 
-**[[Features]]** - Control local features and general avatar functionality.
+<img width="24px" height="24px" alt="PC Only" title="PC Only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> **[[Features]]** - Control local features and general avatar functionality.
 
 **[[System toggles]]** can be found here instead of under **Features** in Android mode.
 
