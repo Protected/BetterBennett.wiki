@@ -1,6 +1,6 @@
 The avatar's expressions menu has the following sections:
 
-**[[Actions]** - Trigger animations that temporarily override locomotion/IK. Basic standing and sitting animations as included in GoGo Loco can be found here, as well as sets of dances and additional animations from other sources.
+**[[Actions]]** - Trigger animations that temporarily override locomotion/IK. Basic standing and sitting animations as included in GoGo Loco can be found here, as well as sets of dances and additional animations from other sources.
 
 **[[Clothes]]** - Toggles and recolor controls for the various parts of the character's outfit.
 
