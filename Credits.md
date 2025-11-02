@@ -38,6 +38,9 @@ Follower (modified)
 Weapon Slash (modified)  
 World transform
 
+Uses **AudioLink** 2.1.0  
+https://github.com/llealloo/audiolink
+
 ## Additional assets
 
 Contains free animations from SimonGhoul's animation pack.  
@@ -48,6 +51,8 @@ https://freesoundstock.com/pages/license-agreement
 
 Contains audio from Quick Sounds.  
 https://quicksounds.com/page/license-agreement
+
+Contains animations by Protected.
 
 Contains menu icons by Protected.
 
