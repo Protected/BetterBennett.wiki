@@ -25,7 +25,7 @@ When you toggle this on, all parts of the avatar will **lose their saturation** 
 | :--- |
 | Features with this symbol can override greyscale mode individually, adding a note of color to a greyscale setup. Edit them or toggle them on to make them colorful again. To reset everything back to greyscale, turn Greyscale mode off and on again. |
 
-**IMPORTANT**: While this feature will remove saturation from the avatar's albedo, the result can still be tinted by colorful light sources and light volumes in the world. You can prevent that on PC by using the Colorless Lighting toggle (see below).
+**IMPORTANT**: While this feature will remove saturation from the avatar's albedo, the result can still be tinted by colorful light sources and light volumes in the world. You can prevent that on PC by using the [[Colorless Lighting|Visuals#-shader-toggles]] toggle.
 
 ## <img width="24px" height="24px" alt="PC only" title="PC only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> High contrast
 
