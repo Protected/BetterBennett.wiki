@@ -55,7 +55,7 @@ On PC, when this toggle is enabled, the avatar will look like a **dark sillouett
 
 Due to shader limitations, enabling *Distant shadow* can force certain avatar features off, such as **Reflections**. These enforced limits will apply to **both Android and PC users** to maximize consistency. Those features will be re-enabled when Distant shadow is toggled back off.
 
-### <img width="24px" height="24px" alt="Android limitations" title="Android limitations" src="https://github.com/user-attachments/assets/bc4ba4d2-a033-4512-8a07-fabf1e719622"> Reflections
+## <img width="24px" height="24px" alt="Android limitations" title="Android limitations" src="https://github.com/user-attachments/assets/bc4ba4d2-a033-4512-8a07-fabf1e719622"> Reflections
 
 Changes the avatar's physically based reflection (PBR) setup, which includes metallics, smoothness and visual reflections including LTCGI. The following setups are available:
 
@@ -64,7 +64,7 @@ Changes the avatar's physically based reflection (PBR) setup, which includes met
 - **Sweaty skin**: Adds a glow to the character's skin and clothes. This setup enhances the effect of light sources and normal maps. Note that in **Cel Shading** mode, specular effects are flatter. On **Android**, only the skin is affected.
 - **Soaked**: Adds a highly specular sheen to the character's skin and clothes, which simulates being wet. On **Android**, only the skin is affected.
 
-### <img width="24px" height="24px" alt="PC only" title="PC only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> Shader toggles
+## <img width="24px" height="24px" alt="PC only" title="PC only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> Shader toggles
 
 A collection of toggles that turn things on and off in Poiyomi Toon Shader. Changing them has no effect on Android or on users who have blocked custom shaders from you.
 
