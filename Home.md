@@ -32,6 +32,5 @@ The following symbols may appear both in the avatar's expression menu and throug
 - **[[Facial Expressions system]]** - Drives the avatar's facial expression.
 - **[[Camera system]]** - Controls the view rendered in the HUD's screen.
 - **[[Interactions]]** - Systems for other users to interact with your avatar.
-- **[[Immersive gestures]]** - Additional systems for you to drive changes in your own avatar.
 
 - **[[Credits]]** - Credits and sources for assets included in the avatar.
