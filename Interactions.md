@@ -8,7 +8,7 @@ This avatar is designed to accept interactions from other avatars or worlds in a
 
 **Eating and chewing**: The avatar will open its mouth in the proximity of food items and then chew if they disappear abruptly. Contact sender tags are: `Food, Yummy, Edible, Candy, Beef, Meat, Steak, Skewer, Nutrients`.
 
-**Head explosion**: The avatar's head will explode if it's struct by an item with one of the following contact sender tags: `Shot, Damage, Bullet, Ammo, Projectile, Blade, Sword, Missile, Weapon`
+**Head explosion**: The avatar's head will explode if it's struct by an item with one of the following contact sender tags: `Shot, Damage, Bullet, Ammo, Projectile, Blade, Sword, Missile, Weapon`. Particles and audio are not available on **Android**.
 
 **Slapped**: The avatar plays a sound effect and changes its facial expression if slapped in the face by another user's hand.
 
