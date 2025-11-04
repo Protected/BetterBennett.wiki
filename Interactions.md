@@ -14,6 +14,8 @@ This avatar is designed to accept interactions from other avatars or worlds in a
 
 **Slapping others**: The avatar plays a sound when slapping another user's head using its right hand.
 
+**Kicking others**: If your avatar's torso is vertical and your left leg is not vertical, the slapping sound effect will be moved from your right hand to your left foot and can be used when kicking. This works best in **full body tracking**. This setup also activates during kicking [[Actions]].
+
 **High five**: A sound plays when the user high fives another user using the avatar's right hand.
 
 **Explosion knockback**: The knockback animation will trigger automatically when an explosion takes place nearby. Possible tags are: `Explosion, Boom`.
