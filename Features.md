@@ -14,6 +14,8 @@ Use this toggle to remove icons from the HUD that show the state of **Flight**, 
 
 The detectors icon lights up to let you know if people are standing behind and close to you, and in what direction. Note that detectors only work if the other user has interactions enabled in their VRChat settings.
 
+Detectors can also trigger a [[camera override|Camera system]].
+
 ## <img width="24px" height="24px" alt="Local only" title="Local only" src="https://github.com/user-attachments/assets/13af0504-6ac9-4fa1-b253-e4d03658760d"> Cameras
 
 Change or turn off the in-avatar camera. You can only use one camera mode at a time. If the camera mode is set to off here, all camera-related features will be disabled.
