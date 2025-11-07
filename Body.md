@@ -16,7 +16,7 @@ Toggles the avatar's canonical (cartoon) scars on **PC**. Note that on **Android
 
 ### <img width="24px" height="24px" alt="PC only" title="PC only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> Lacerations (halloween)
 
-Toggles more realistic wounds on and off. Not available on **Android**.
+Toggles more realistic wounds on and off. Not available on **Android**. Requires **[Smooth shading](Visuals#-smooth-shading-default)**.
 
 ### <img width="24px" height="24px" alt="PC only" title="PC only" src="https://github.com/user-attachments/assets/0dd5c83f-6648-41a3-bad1-0e3167558dd2"> Bags under eyes
 
