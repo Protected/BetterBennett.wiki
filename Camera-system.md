@@ -64,7 +64,7 @@ This [[control gesture|System-toggles#control-gestures]] converts a camera overr
 - **Minimized**: `Left HandGun + Right HandGun`
 - **Maximized**: Pull the `Right trigger` all the way down
 
-## Zoom and rotation
+## <img width="24px" height="24px" alt="VR only" title="VR only" src="https://github.com/user-attachments/assets/af44356e-32ca-4232-aa44-cbe5f0d7cdcd"> Zoom and rotation
 
 Some camera modes can be zoomed or rotated! The following [[control gestures|System-toggles#control-gestures]] control camera zoom and rotation:
 
