@@ -15,6 +15,7 @@ See **[[Camera system]]**:
 
 Other gestures:
 - **[[Redrop beacon|Features#-drop-beacon]]** (`Left trigger`)
+- **Prevent AFK animation** (`Left RockNRoll + AFK`) - Retain IK during AFK mode. The gesture is only needed while entering AFK.
 - **Emergency flight interruption** (`Left trigger (full) + Right trigger (full)`) - Kills [[GoGo Loco]] flight/dash if they get stuck.
 
 ## Face gestures
